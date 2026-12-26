@@ -71,7 +71,7 @@ st.set_page_config(
 st.title("Labour Wage Prediction System")
 
 st.write("Enter worker details")
-# ----------------------------
+# ------------
 # STATE DROPDOWN
 # -----------------------------
 
